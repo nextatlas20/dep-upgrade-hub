@@ -1,0 +1,9 @@
+{
+  "library": "cinder-queue",
+  "current_version": "0.11.2",
+  "target_version": "0.12.0",
+  "owner": "priya.raman",
+  "breaking_changes": true,
+  "tests_passing": true,
+  "security_review": false
+}
