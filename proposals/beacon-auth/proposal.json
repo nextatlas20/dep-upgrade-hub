@@ -1,0 +1,9 @@
+{
+  "library": "beacon-auth",
+  "current_version": "1.8.4",
+  "target_version": "1.9.0",
+  "owner": "devon.ito",
+  "breaking_changes": false,
+  "tests_passing": false,
+  "security_review": false
+}
