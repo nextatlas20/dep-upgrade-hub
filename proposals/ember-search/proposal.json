@@ -1,0 +1,9 @@
+{
+  "library": "ember-search",
+  "current_version": "3.2.0",
+  "target_version": "3.3.0",
+  "owner": "sana.okafor",
+  "breaking_changes": false,
+  "tests_passing": true,
+  "security_review": false
+}
