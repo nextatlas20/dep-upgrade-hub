@@ -1,0 +1,9 @@
+{
+  "library": "frost-storage",
+  "current_version": "1.0.5",
+  "target_version": "1.1.0",
+  "owner": "kai.nakamura",
+  "breaking_changes": true,
+  "tests_passing": true,
+  "security_review": true
+}
