@@ -1,0 +1,9 @@
+{
+  "library": "harbor-config",
+  "current_version": "1.4.0",
+  "target_version": "1.5.0",
+  "owner": "noor.haddad",
+  "breaking_changes": false,
+  "tests_passing": true,
+  "security_review": false
+}
